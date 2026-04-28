@@ -64,6 +64,7 @@ select,input{
 
 select{
     background-color: hsl(240, 40%, 34%);
+    color: white;
 }
 input{
     background-color: hsla(228, 67%, 32%, 0.294);
