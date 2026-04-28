@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title> Convertisseur D'unite</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="salut">
+        <h1>Bienvenue! Ingenieur, au Convertisseur d'Unite </h1>
+    </div>
+    <div class="choix">
+        <h2>Faites un choix d'unite</h2>
+        <!--Les different unite a convertir-->
+        <select name="unite" id="unite"> 
+            <!--Les option d'unite-->
+            <option value="">-- Le choix ici --</option>
+            <option value="longeur">Longeur</option>
+            <option value="vitesse">Vitesse</option>
+            <option value="pression">Pression</option>
+            <option value="densite">Densite</option>
+            <option value="force">Force</option>
+        </select>
+    </div>
+    <div class="message">
+        <h3 id="choix">Pas de choix fait!</h3>
+        <p class="erreur" id="erreur"></p>
+    </div>
+    <div class="champ-saisi">
+        
+        <div class="converti-de">
+            <select name="converti_de" id="converti_de">
+                <!--Espace pour les options cree-->
+            </select>
+            <input type="text" name="valuer_de" id="valuer_de">
+        </div>
+        <p> a </p>
+        <div class="converti-a">
+            <select name="converti_a" id="converti_a">
+                <!--Espace pour les options cree-->
+            </select>
+            <input type="text" name="valuer_a" id="valuer_a">
+        </div>
+    </div>
+<script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,70 @@
+:root{
+
+}
+*{
+    font-family: sans-serif;
+    background-color: rgba(232, 242, 242, 0.636);
+}
+body{
+    display: flex;
+    flex-direction: column;
+    width: inherit;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+}
+.salut{
+    display: flex;
+    flex-direction: column;
+    width: inherit;
+    align-items: center;
+    text-align: center;
+}
+
+.choix{
+    display: flex;
+    flex-direction: column;
+    width: inherit;
+    justify-content: center;
+    align-items: center;
+
+}
+
+.erreur{
+    color: red;
+}
+
+.champ-saisi{
+    display: flex;
+    flex-direction: row;
+    width: inherit;
+    justify-content: center;
+    align-items: center;
+    gap: 0.5rem;
+}
+
+.converti-a,.converti-de{
+    display: flex;
+    flex-direction: column;
+    width: inherit;
+    justify-content: center;
+    align-items: center;
+    gap: 0.5rem;
+}
+
+select,input{
+    width: 250px;
+    max-width: 250px;
+    height: 50px;
+    padding: auto;
+    border: none;
+    border-radius: 10px;
+
+}
+
+select{
+    background-color: hsl(240, 40%, 34%);
+}
+input{
+    background-color: hsla(228, 67%, 32%, 0.294);
+}
